@@ -1,0 +1,5 @@
+# Ambiente do notebook. Inclui tudo o que a aplicação usa (a mesma versão do scikit-learn,
+# para o base_app/model.joblib abrir na aplicação).
+-r base_app/requirements.txt
+matplotlib
+jupyter
