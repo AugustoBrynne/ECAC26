@@ -1,0 +1,21 @@
+streamlit==1.67.0
+pandas==3.1.1
+scikit-learn==1.9.1
+joblib==1.6.0
+numpy==2.5.5
+# Características engenheiradas (secção 10.1)
+librosa
+imageio-ffmpeg
+pillow
+scipy
+# Modelos pré-treinados fornecidos (ecac_extractors, secção 10.2)
+torch
+torchvision
+torchlibrosa==0.1.0
+sentence-transformers
+huggingface_hub
+soundfile
+soxr
+tqdm
+# Só é preciso se o pipeline final usar SMOTE ou sobreamostragem (secção 13)
+imbalanced-learn
